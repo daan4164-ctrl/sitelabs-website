@@ -1,0 +1,32 @@
+<over-ons.html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Over Ons - SiteLabs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">SiteLabs Web Design</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="diensten.html">Diensten</a>
+        <a href="prijzen.html">Prijzen</a>
+        <a href="over-ons.html">Over Ons</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h1>Over SiteLabs</h1>
+    <p>Wij zijn een jong webdesign team dat kleine bedrijven helpt om professioneel online zichtbaar te worden.</p>
+</section>
+
+<footer>
+    <p>© 2026 SiteLabs Web Design</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<index.html(Home)>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SiteLabs Web Design</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">SiteLabs Web Design</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="diensten.html">Diensten</a>
+        <a href="prijzen.html">Prijzen</a>
+        <a href="over-ons.html">Over Ons</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Professionele Websites Voor Kleine Bedrijven</h1>
+    <p>Betaalbare websites voor kappers, sleutelmakers, spa’s en meer.</p>
+    <a href="contact.html" class="btn">Vraag Gratis Advies</a>
+</section>
+
+<section class="section">
+    <h2>Waarom SiteLabs?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Snel Online</h3>
+            <p>Binnen enkele dagen staat uw website live.</p>
+        </div>
+        <div class="card">
+            <h3>Betaalbaar</h3>
+            <p>Professioneel design zonder hoge kosten.</p>
+        </div>
+        <div class="card">
+            <h3>Mobiel Vriendelijk</h3>
+            <p>Perfect zichtbaar op telefoon en tablet.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 SiteLabs Web Design</p>
+</footer>
+
+</body>
+</html>

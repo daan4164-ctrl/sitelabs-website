@@ -1,0 +1,47 @@
+<diensten.html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diensten - SiteLabs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">SiteLabs Web Design</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="diensten.html">Diensten</a>
+        <a href="prijzen.html">Prijzen</a>
+        <a href="over-ons.html">Over Ons</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h1>Onze Diensten</h1>
+    <p>Wij bouwen professionele websites voor kleine bedrijven.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Website Ontwikkeling</h3>
+            <p>Moderne en snelle websites op maat.</p>
+        </div>
+        <div class="card">
+            <h3>SEO Basis</h3>
+            <p>Uw bedrijf beter vindbaar in Google.</p>
+        </div>
+        <div class="card">
+            <h3>Onderhoud</h3>
+            <p>Updates en kleine aanpassingen indien nodig.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 SiteLabs Web Design</p>
+</footer>
+
+</body>
+</html>

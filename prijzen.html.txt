@@ -1,0 +1,46 @@
+<prijzen.html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prijzen - SiteLabs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">SiteLabs Web Design</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="diensten.html">Diensten</a>
+        <a href="prijzen.html">Prijzen</a>
+        <a href="over-ons.html">Over Ons</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h1>Onze Prijzen</h1>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Basic - €149</h3>
+            <p>1 Pagina<br>Mobiel vriendelijk<br>Contactknop</p>
+        </div>
+        <div class="card">
+            <h3>Business - €299</h3>
+            <p>3 Pagina’s<br>Contactformulier<br>Google Maps</p>
+        </div>
+        <div class="card">
+            <h3>Premium - €499</h3>
+            <p>5 Pagina’s<br>SEO Basis<br>Extra design</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 SiteLabs Web Design</p>
+</footer>
+
+</body>
+</html>
